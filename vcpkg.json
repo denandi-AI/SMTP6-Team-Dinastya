@@ -1,0 +1,1 @@
+{"name":"smtp-lab","version-string":"1.0","dependencies":[{"name":"curl","features":["ssl"]}]}
