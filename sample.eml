@@ -1,0 +1,20 @@
+Content-Type: multipart/mixed; boundary=------------------------6JWEwRNSnv2SU1WCub9NeN
+Mime-Version: 1.0
+Date: Wed, 16 Dec 2026 19:11:14 +0000
+From: <student@example.test>
+To: <teacher@example.test>
+Subject: =?UTF-8?B?0JvQoCA2IOKAlCDRgtC10YHRgg==?=
+X-Mailer: SMTP6
+
+--------------------------6JWEwRNSnv2SU1WCub9NeN
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: base64
+
+0J/RgNC+0LLQtdGA0LrQsCBTTVRQLg0K0JLRgtC+0YDQsNGPINGB0YLRgNC+0LrQsC4NCg==
+--------------------------6JWEwRNSnv2SU1WCub9NeN
+Content-Disposition: attachment; filename="example.txt"
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+
+0JrQvtC90YLRgNC+0LvRjNC90L7QtSDQstC70L7QttC10L3QuNC1INC00LvRjyDQm9CgIDYuCg==
+--------------------------6JWEwRNSnv2SU1WCub9NeN--
